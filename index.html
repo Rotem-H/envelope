@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Envelope + Letter (Open/Close on Click)</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong>Dear אמא.</strong>
+                        <h1 style="font-size: 8px; color: #b52141; margin: 0%;">הסיבות בגינן מומלץ לך לשקול בחיוב השאלת רכבך לילדתך הבכורה בתאריכים 22.10-23.10:</h1>
+                        <p>
+                            1. פחות סיכון ביטחוני. נערה במדים זו מטרה קלה. ברכב, אהיה בטוחה (לפחות מבחינה ביטחונית)</br>
+                            2. לא אגיע עם בחילות מטורפות לבסיס מנסיעה בקו 17 עם כל החרדים והביביסטים של צפת</br>
+                            3. את אוהבת אותי מאוד ורק רוצה שיהיה לי טוב</br>
+                            4. תמיד תזכרי שאת עוזרת לחיילת במצוקה שכל תכליתה היא להגן על מדינת ישראל ועל אזרחיה בפרט</br>
+                            <span style="display: block; text-align: center; font-size: 11px;"></br>אוהבת המון,</br> רותם</br>💌</span>
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+    <script>
+        const envelope = document.querySelector('.envelope-wrapper');
+        envelope.addEventListener('click', () => {
+            envelope.classList.toggle('flap');
+        });
+    </script>
+</body>
+</html>
